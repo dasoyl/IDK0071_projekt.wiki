@@ -12,10 +12,12 @@ Backend funktsionaalsus:
 
 ### 2. Iteratsioon - Veebileht, liidestus
 Kliendipoolne veebilehe UI:
-Kategooria loomine (nimetus, kategooria tähtsus ja soovitav täitmistähtaeg määramine)
 Nimekirjade sirvimine (kategooria filtriga vaade tagastus)
 * Ülesande kategooria, täitmistähtaja, prioriteedi ja oleku seadistamine.
 * Ülesannete filtreerimine kategooria, täitmistähtaja, prioriteedi ja oleku põhjal.
+
+
+### 3. Iteratsioon - Logimine. Nimekirjade jagamine.
 * Kasutaja registreerimine.
 
 Kasutaja registreerimine:
@@ -23,7 +25,5 @@ Kasutaja registreerimine:
 * Sisselogimise aken
 * Veateated ja muud teavitussõnumid
 
-
-### 3. Iteratsioon - Nimekirjade jagamine, ülesannete delegeerimine
 * Ülesandeid on võimalik jagada teiste kasutajatega.
 * Ülesannete otsing pealkirja põhjal.
