@@ -27,3 +27,5 @@ Kasutaja registreerimine:
 
 * Ülesandeid on võimalik jagada teiste kasutajatega.
 * Ülesannete otsing pealkirja põhjal.
+
+* Testid
