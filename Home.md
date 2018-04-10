@@ -15,6 +15,9 @@ Kliendipoolne veebilehe UI:
 Nimekirjade sirvimine (filtridega vaade tagastus)
 * Ülesande pealkiri, kirjeldus, täitmistähtaja, prioriteedi ja oleku seadistamine.
 * Ülesannete filtreerimine täitmistähtaja, prioriteedi ja oleku põhjal.
+* Html disain
+* FrontEnd funktsioonid
+* Andmebaasiga sidumine (MariaDb)
 
 
 ### 3. Iteratsioon - Logimine. Nimekirjade jagamine.
