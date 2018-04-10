@@ -18,9 +18,7 @@ Nimekirjade sirvimine (filtridega vaade tagastus)
 
 
 ### 3. Iteratsioon - Logimine. Nimekirjade jagamine.
-* Kasutaja registreerimine.
 
-Kasutaja registreerimine:
 * Kasutaja registreerimise aken (email, kasutajanimi, parool)
 * Sisselogimise aken
 * Veateated ja muud teavitussõnumid
