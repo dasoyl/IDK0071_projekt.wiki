@@ -26,7 +26,6 @@ Nimekirjade sirvimine (filtridega vaade tagastus)
 * Sisselogimise aken
 * Veateated ja muud teavitussõnumid
 
-* Ülesandeid on võimalik jagada teiste kasutajatega.
 * Ülesannete otsing pealkirja põhjal.
 
 * Testid
